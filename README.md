@@ -8,7 +8,6 @@ It processes selected frames from a fashion video, detects visible
 clothing items, retrieves visually similar products from a catalogue,
 and assigns a fashion-vibe label using text metadata.
 
-> **Project:** Group 23\
 > **Core technologies:** YOLOv8n, CLIP (ViT-B/32), FAISS, keyword-based
 > NLP
 
@@ -250,12 +249,12 @@ Potential next steps identified for the project include:
 
 ## Team
 
-**Group 23**
 
-  Name                  Student ID
-  ------------------- ------------
-  Awi Kumari               2330371
-  Amrutanshu Nanda         2330362
+
+  Name                
+  ------------------- 
+  Awi Kumari              
+  Amrutanshu Nanda        
 
 
 ------------------------------------------------------------------------
