@@ -256,8 +256,7 @@ Potential next steps identified for the project include:
   ------------------- ------------
   Awi Kumari               2330371
   Amrutanshu Nanda         2330362
-  Aditya Kumar             2330132
-  Abhishek Karmakar        2330281
+
 
 ------------------------------------------------------------------------
 
